@@ -28,13 +28,15 @@ Kiword 是一款为 **K-12 学生与家长**打造的**语音转文字（听写�
 
 <div align="center">
 
-**原位翻译** — 选中任意文本，即刻获得翻译。
+**AI 润色 + 原地翻译** — 选中任意文本，按 **Alt** 修正写作，按 **Alt + K** 就地翻译。
 
-![Kiword 原位翻译选中文本](docs/marketing/demoVedios/translation_demo.gif)
+[![观看 35 秒家长版演示](docs/marketing/demoVedios/demo-parents-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-parents.mp4)
 
-**语法与写作润色** — 修正语法、优化表达，同时保留你的原意。
+**作文润色 + 学术翻译** — 为学生准备的同一套工具。
 
-![Kiword 润色语法、修正写作](docs/marketing/demoVedios/Polish_grammar_fixing.gif)
+[![观看 25 秒学生版演示](docs/marketing/demoVedios/demo-students-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-students.mp4)
+
+<sub>静音播放 · 字幕已烧录在画面中</sub>
 
 </div>
 
