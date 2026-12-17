@@ -30,13 +30,13 @@ Built on local, **on-device AI**, Kiword also doubles as a fast **voice typing t
 
 **AI polish & in-place translation** — select any text, press **Alt** to fix the writing, **Alt + K** to translate.
 
-[![Watch the 35-second parent demo](docs/marketing/demoVedios/demo-parents-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-parents.mp4)
+https://github.com/user-attachments/assets/a58d1638-bc98-4dde-b549-e6a100f9b5fb
 
 **Essay polish & academic translation** — the same tools, for students.
 
-[![Watch the 25-second student demo](docs/marketing/demoVedios/demo-students-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-students.mp4)
+https://github.com/user-attachments/assets/602c67a2-f4d7-42bf-b6d2-c5e16e3dbb62
 
-<sub>Silent playback · captions are on screen</sub>
+<sub>Silent playback · captions are on screen · tap to play</sub>
 
 </div>
 

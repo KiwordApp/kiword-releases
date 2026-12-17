@@ -30,13 +30,13 @@ Kiword 是一款为 **K-12 学生与家长**打造的**语音转文字（听写�
 
 **AI 润色 + 原地翻译** — 选中任意文本，按 **Alt** 修正写作，按 **Alt + K** 就地翻译。
 
-[![观看 35 秒家长版演示](docs/marketing/demoVedios/demo-parents-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-parents.mp4)
+https://github.com/user-attachments/assets/a58d1638-bc98-4dde-b549-e6a100f9b5fb
 
 **作文润色 + 学术翻译** — 为学生准备的同一套工具。
 
-[![观看 25 秒学生版演示](docs/marketing/demoVedios/demo-students-poster.webp)](https://github.com/KiwordApp/kiword-releases/blob/main/docs/marketing/demoVedios/demo-students.mp4)
+https://github.com/user-attachments/assets/602c67a2-f4d7-42bf-b6d2-c5e16e3dbb62
 
-<sub>静音播放 · 字幕已烧录在画面中</sub>
+<sub>静音播放 · 字幕已烧录在画面中 · 点击即可播放</sub>
 
 </div>
 
